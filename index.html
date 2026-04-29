@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pushkar Jain — Full-Stack Developer</title>
+  <meta name="description" content="Pushkar Jain — Full-Stack Developer. Building visually engaging UIs and scalable apps with React, Node.js, and AI." />
+  <meta name="author" content="Pushkar Jain" />
+  <meta property="og:title" content="Pushkar Jain — Full-Stack Developer" />
+  <meta property="og:description" content="Delhi raised, building for the web." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">pj</a>
+      <div class="nav-right">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle dark/light mode">◐</button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+      <!-- Mobile nav drawer -->
+      <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+        <a href="#work" class="mobile-nav-link">Work</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <span class="hero-label">Full-Stack Developer</span>
+
+        <h1 class="hero-title"><span>Pushkar</span><br /><span>Jain</span></h1>
+
+        <p class="hero-subtitle">I create visually engaging, functional UIs and build scalable full-stack apps with React, APIs, and AI features like RAG systems — focused on seamless, user-centric experiences.</p>
+        <div class="hero-pills">
+          <span class="pill pill--available">
+            <span class="pill-dot"></span>Available for work
+          </span>
+          <span class="pill">Sonipat, India</span>
+          <span class="pill">Rishihood University</span>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/pushkar-bit" target="_blank" rel="noopener" class="hero-link">GitHub ↗</a>
+          <a href="https://leetcode.com/pushkarjain" target="_blank" rel="noopener" class="hero-link">LeetCode ↗</a>
+          <a href="https://www.codechef.com/users/pushkarjain" target="_blank" rel="noopener" class="hero-link">CodeChef ↗</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-photo-wrap">
+          <img src="image.png" alt="Pushkar Jain" class="hero-photo" id="hero-photo" />
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">Scroll ↓</div>
+  </section>
+
+  <!-- ─── MARQUEE STRIP ─── -->
+  <div class="marquee-wrapper" aria-hidden="true">
+    <div class="marquee-track marquee-fwd">
+      <div class="marquee-content">
+        <span>React.js</span><span class="sep">·</span>
+        <span>Node.js</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>Python</span><span class="sep">·</span>
+        <span>Express JS</span><span class="sep">·</span>
+        <span>MySQL</span><span class="sep">·</span>
+        <span>Tableau</span><span class="sep">·</span>
+        <span>Data Structures</span><span class="sep">·</span>
+        <span>REST APIs</span><span class="sep">·</span>
+        <span>RAG Systems</span><span class="sep">·</span>
+        <span>Problem Solving</span><span class="sep">·</span>
+        <span>Public Speaking</span><span class="sep">·</span>
+        <span>Entrepreneurship</span><span class="sep">·</span>
+        <span>Open Source</span><span class="sep">·</span>
+        <span>Good Vibes</span><span class="sep">·</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>React.js</span><span class="sep">·</span>
+        <span>Node.js</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>Python</span><span class="sep">·</span>
+        <span>Express JS</span><span class="sep">·</span>
+        <span>MySQL</span><span class="sep">·</span>
+        <span>Tableau</span><span class="sep">·</span>
+        <span>Data Structures</span><span class="sep">·</span>
+        <span>REST APIs</span><span class="sep">·</span>
+        <span>RAG Systems</span><span class="sep">·</span>
+        <span>Problem Solving</span><span class="sep">·</span>
+        <span>Public Speaking</span><span class="sep">·</span>
+        <span>Entrepreneurship</span><span class="sep">·</span>
+        <span>Open Source</span><span class="sep">·</span>
+        <span>Good Vibes</span><span class="sep">·</span>
+      </div>
+    </div>
+    <div class="marquee-track marquee-rev">
+      <div class="marquee-content">
+        <span>Good Vibes</span><span class="sep">·</span>
+        <span>Open Source</span><span class="sep">·</span>
+        <span>Entrepreneurship</span><span class="sep">·</span>
+        <span>Public Speaking</span><span class="sep">·</span>
+        <span>Problem Solving</span><span class="sep">·</span>
+        <span>RAG Systems</span><span class="sep">·</span>
+        <span>REST APIs</span><span class="sep">·</span>
+        <span>Data Structures</span><span class="sep">·</span>
+        <span>Tableau</span><span class="sep">·</span>
+        <span>MySQL</span><span class="sep">·</span>
+        <span>Express JS</span><span class="sep">·</span>
+        <span>Python</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>Node.js</span><span class="sep">·</span>
+        <span>React.js</span><span class="sep">·</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>Good Vibes</span><span class="sep">·</span>
+        <span>Open Source</span><span class="sep">·</span>
+        <span>Entrepreneurship</span><span class="sep">·</span>
+        <span>Public Speaking</span><span class="sep">·</span>
+        <span>Problem Solving</span><span class="sep">·</span>
+        <span>RAG Systems</span><span class="sep">·</span>
+        <span>REST APIs</span><span class="sep">·</span>
+        <span>Data Structures</span><span class="sep">·</span>
+        <span>Tableau</span><span class="sep">·</span>
+        <span>MySQL</span><span class="sep">·</span>
+        <span>Express JS</span><span class="sep">·</span>
+        <span>Python</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>Node.js</span><span class="sep">·</span>
+        <span>React.js</span><span class="sep">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── WORK SECTION ─── -->
+  <section class="section" id="work">
+    <div class="work-header">
+      <span class="work-section-label">Selected Projects</span>
+      <h2 class="work-heading">Work</h2>
+    </div>
+
+    <div class="work-list">
+
+      <!-- ── Card 01 ── -->
+      <article class="wcard" id="proj-healthcare"
+               data-href="https://github.com/pushkar-bit/Section-E_G-19_Healthcare-Patient-Readmission-Intelligence"
+               role="link" tabindex="0"
+               aria-label="View Healthcare project on GitHub">
+        <div class="wcard-inner">
+          <div class="wcard-top">
+            <span class="wcard-num">01</span>
+            <div class="wcard-tags">
+              <span class="wtag">Data Analytics</span>
+              <span class="wtag-sep">·</span>
+              <span class="wtag">Tableau</span>
+            </div>
+          </div>
+          <div class="wcard-body">
+            <p class="wcard-context">Academic Project · Rishihood University</p>
+            <h3 class="wcard-title">Healthcare – Patient Readmission Intelligence</h3>
+            <p class="wcard-meta">April 2026 · Remote</p>
+            <div class="wcard-stats">
+              <div class="wstat">
+                <span class="wstat-value">Tableau</span>
+                <span class="wstat-label">Interactive dashboards</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-value">KPIs</span>
+                <span class="wstat-label">Readmission rate · Length of stay</span>
+              </div>
+            </div>
+          </div>
+          <div class="wcard-desc-list">
+            <p>Built interactive dashboards in Tableau to analyze hospital readmission trends.</p>
+            <p>Processed and transformed raw healthcare data; created KPIs like readmission rate and length of stay.</p>
+            <p>Developed dashboards with filters, drill-downs, and calculated fields for actionable insights.</p>
+            <p>Published dashboards for stakeholder access and data-driven decision-making.</p>
+          </div>
+          <div class="wcard-image-wrap">
+            <img src="img_ecommerce.png" alt="Healthcare Patient Readmission Intelligence dashboard" class="wcard-image" loading="lazy" />
+            <div class="wcard-image-overlay"></div>
+          </div>
+          <div class="wcard-footer">
+            <a href="https://github.com/pushkar-bit/Section-E_G-19_Healthcare-Patient-Readmission-Intelligence"
+               target="_blank" rel="noopener" class="wcard-link" id="wlink-healthcare">View on GitHub ↗</a>
+            <!-- invisible overlay makes whole card clickable -->
+            <a href="https://github.com/pushkar-bit/Section-E_G-19_Healthcare-Patient-Readmission-Intelligence"
+               target="_blank" rel="noopener" class="wcard-overlay" aria-hidden="true" tabindex="-1"></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="wcard-divider"></div>
+
+      <!-- ── Card 02 ── -->
+      <article class="wcard" id="proj-mutualfund"
+               data-href="https://github.com/pushkar-bit/G-3-DVA-Capstone-Project"
+               role="link" tabindex="0"
+               aria-label="View Mutual Fund project on GitHub">
+        <div class="wcard-inner">
+          <div class="wcard-top">
+            <span class="wcard-num">02</span>
+            <div class="wcard-tags">
+              <span class="wtag">Finance Analytics</span>
+              <span class="wtag-sep">·</span>
+              <span class="wtag">Dashboard</span>
+            </div>
+          </div>
+          <div class="wcard-body">
+            <p class="wcard-context">Academic Project · Rishihood University</p>
+            <h3 class="wcard-title">Mutual Fund Analytics Dashboard</h3>
+            <p class="wcard-meta">February 2026 · Remote</p>
+            <div class="wcard-stats">
+              <div class="wstat">
+                <span class="wstat-value">CAGR</span>
+                <span class="wstat-label">NAV-based return metrics</span>
+              </div>
+              <div class="wstat">
+                <span class="wstat-value">XIRR</span>
+                <span class="wstat-label">Real-time investment insights</span>
+              </div>
+            </div>
+          </div>
+          <div class="wcard-desc-list">
+            <p>Analyzed mutual fund performance using NAV-based return metrics (CAGR/XIRR).</p>
+            <p>Built dashboards for portfolio tracking and fund comparison.</p>
+            <p>Evaluated risk and returns to identify top-performing funds.</p>
+            <p>Automated analysis for real-time investment insights.</p>
+          </div>
+          <div class="wcard-image-wrap">
+            <img src="img_api.png" alt="Mutual Fund Analytics Dashboard" class="wcard-image" loading="lazy" />
+            <div class="wcard-image-overlay"></div>
+          </div>
+          <div class="wcard-footer">
+            <a href="https://github.com/pushkar-bit/G-3-DVA-Capstone-Project"
+               target="_blank" rel="noopener" class="wcard-link" id="wlink-mutualfund">View on GitHub ↗</a>
+            <!-- invisible overlay makes whole card clickable -->
+            <a href="https://github.com/pushkar-bit/G-3-DVA-Capstone-Project"
+               target="_blank" rel="noopener" class="wcard-overlay" aria-hidden="true" tabindex="-1"></a>
+          </div>
+        </div>
+      </article>
+
+    </div><!-- /work-list -->
+
+    <div class="work-more">
+      <p class="work-more-text">
+        Want to see more?
+        <a href="https://github.com/pushkar-bit" target="_blank" rel="noopener" class="work-more-link" id="link-more-github">See everything on GitHub ↗</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT SECTION ─── -->
+  <section class="about-section" id="about">
+
+    <div class="about-hdr">
+      <em class="about-eyebrow">My story</em>
+      <h2 class="about-big-heading">About</h2>
+    </div>
+
+    <div class="about-layout">
+
+      <!-- LEFT: body text -->
+      <div class="about-prose">
+        <p><strong>Full-Stack Developer focused on building things people actually love to use.</strong> I create visually engaging, functional UIs and build scalable apps with React, Node.js, and AI — focused on seamless, user-centric experiences.</p>
+        <p><strong>My process starts with understanding the problem.</strong> Before writing a single line of code, I want to know who it's for and why it matters. I take ownership of the full stack — from database schema to UI polish.</p>
+        <p><strong>I love working in teams that ship fast</strong> and debate the right solution. Currently a student at Rishihood University x Newton School of Technology, I've worked as a Software Developer at Launchbel Global and led growth initiatives as part of the Arthakram Consulting Club.</p>
+
+        <div class="about-extras">
+          <div class="about-extra-block">
+            <h4 class="about-sidebar-label">Extra-Curricular</h4>
+            <ul class="about-extras-list">
+              <li>Arthakram Consulting Club — Growth &amp; Development Head</li>
+              <li>LSSC Declamation Champion</li>
+              <li>InterSchool Jam Competition Winner</li>
+              <li>InterSchool MUN Debate Champion</li>
+              <li>LSSC Level Painting Competition Winner</li>
+              <li>Event Management (Fests &amp; Concerts)</li>
+              <li>Dropshipping</li>
+            </ul>
+          </div>
+          <div class="about-extra-block">
+            <h4 class="about-sidebar-label">Certifications</h4>
+            <ul class="about-extras-list">
+              <li>Declamation in English Speaking — Interschool <span class="about-year">July 2024</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <a href="mailto:pushkar.jain2024@mnt.rishihood.edu.in" class="about-resume-link" id="about-resume-link">
+          Get in touch <span class="about-resume-arrow">→</span>
+        </a>
+      </div>
+
+      <!-- RIGHT: sidebar -->
+      <div class="about-sidebar">
+
+        <!-- Experience -->
+        <div class="about-exp-block">
+          <p class="about-sidebar-label">Experience</p>
+          <ul class="about-exp-list">
+            <li class="about-exp-row">
+              <div class="about-exp-left">
+                <span class="about-exp-company">Launchbel Global</span>
+                <span class="about-exp-role">Software Developer · Remote</span>
+                <span class="about-exp-note">Web development &amp; capstone project work</span>
+              </div>
+              <span class="about-exp-year">May – Jun 2025</span>
+            </li>
+            <li class="about-exp-row">
+              <div class="about-exp-left">
+                <span class="about-exp-company">Apollo Medskills</span>
+                <span class="about-exp-role">Growth &amp; Development Head · Rishihood Univ.</span>
+                <span class="about-exp-note">Zarmed University × Apollo Medskills marketing project</span>
+              </div>
+              <span class="about-exp-year">Apr 2025</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Education -->
+        <div class="about-exp-block">
+          <p class="about-sidebar-label">Education</p>
+          <ul class="about-exp-list">
+            <li class="about-exp-row">
+              <div class="about-exp-left">
+                <span class="about-exp-company">Rishihood University × Newton School</span>
+                <span class="about-exp-role">B.Tech CSE</span>
+              </div>
+              <span class="about-exp-year">2024 — Now</span>
+            </li>
+            <li class="about-exp-row">
+              <div class="about-exp-left">
+                <span class="about-exp-company">Sacred Heart Sr. Sec. School</span>
+                <span class="about-exp-role">Class XII · 77.8%</span>
+              </div>
+              <span class="about-exp-year">2023 – 2024</span>
+            </li>
+            <li class="about-exp-row">
+              <div class="about-exp-left">
+                <span class="about-exp-company">Tagore Public School</span>
+                <span class="about-exp-role">Class X · 93.4%</span>
+              </div>
+              <span class="about-exp-year">2021 – 2022</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skills -->
+        <div class="about-skills-block">
+          <p class="about-sidebar-label">Skills</p>
+          <div class="about-skill-tags">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express JS</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">C</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">Tableau</span>
+            <span class="skill-pill">Data Structures</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">Public Speaking</span>
+            <span class="skill-pill">Critical Thinking</span>
+            <span class="skill-pill">Entrepreneurship</span>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <p class="about-location">
+          <span class="about-loc-dot">◉</span>
+          Based in Sonipat, India · Open to remote work
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT SECTION ─── -->
+  <section class="contact-section" id="contact">
+
+    <div class="contact-hdr">
+      <em class="contact-eyebrow">Get in touch</em>
+      <h2 class="contact-big-heading">Say hi!</h2>
+    </div>
+
+    <div class="contact-body">
+      <div class="contact-cta-wrap">
+        <a href="mailto:pushkar.jain2024@mnt.rishihood.edu.in" class="contact-cta" id="contact-email-link">
+          Let's talk <span class="contact-cta-arrow">→</span>
+        </a>
+        <p class="contact-email-plain">pushkar.jain2024@mnt.rishihood.edu.in</p>
+        <p class="contact-email-plain">+91 79888 05107</p>
+        <p class="contact-loc">
+          <span class="contact-loc-dot">◉</span> Sonipat, India
+        </p>
+      </div>
+
+      <div class="contact-socials">
+        <a href="https://github.com/pushkar-bit" target="_blank" rel="noopener" class="contact-social" id="link-github">GitHub</a>
+        <span class="contact-sep">·</span>
+        <a href="https://www.linkedin.com/in/pushkar-jain" target="_blank" rel="noopener" class="contact-social" id="link-linkedin">LinkedIn</a>
+        <span class="contact-sep">·</span>
+        <a href="https://leetcode.com/pushkarjain" target="_blank" rel="noopener" class="contact-social" id="link-leetcode">LeetCode</a>
+        <span class="contact-sep">·</span>
+        <a href="https://www.codechef.com/users/pushkarjain" target="_blank" rel="noopener" class="contact-social" id="link-codechef">CodeChef</a>
+        <span class="contact-sep">·</span>
+        <a href="https://codeforces.com/profile/pushkarjain" target="_blank" rel="noopener" class="contact-social" id="link-codeforces">Codeforces</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">© <span id="year"></span> Pushkar Jain · Full-Stack Developer</span>
+      <a href="#home" class="footer-top" id="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
